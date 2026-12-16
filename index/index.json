@@ -5,79 +5,79 @@
         {
           "divisions": [],
           "name": "AITU 2026",
-          "path": "competitions/aitu/2026",
+          "path": "competitions/aitu-ctf/2026",
           "rounds": [
             {
               "challenges": [
                 {
                   "category": "crypto",
-                  "id": "aitu-2026-qualification-crypto-001",
+                  "id": "aitu-ctf-2026-qualification-crypto-001",
                   "name": "The_fog_has_returned_to_Inaba",
-                  "path": "competitions/aitu/2026/rounds/qualification/crypto/001-the-fog-has-returned-to-inaba",
+                  "path": "competitions/aitu-ctf/2026/rounds/qualification/crypto/001-the-fog-has-returned-to-inaba",
                   "slug": "001-the-fog-has-returned-to-inaba"
                 },
                 {
                   "category": "osint",
-                  "id": "aitu-2026-qualification-osint-001",
+                  "id": "aitu-ctf-2026-qualification-osint-001",
                   "name": "Arirang",
-                  "path": "competitions/aitu/2026/rounds/qualification/osint/001-arirang",
+                  "path": "competitions/aitu-ctf/2026/rounds/qualification/osint/001-arirang",
                   "slug": "001-arirang"
                 },
                 {
                   "category": "osint",
-                  "id": "aitu-2026-qualification-osint-002",
+                  "id": "aitu-ctf-2026-qualification-osint-002",
                   "name": "Gazelle",
-                  "path": "competitions/aitu/2026/rounds/qualification/osint/002-gazelle",
+                  "path": "competitions/aitu-ctf/2026/rounds/qualification/osint/002-gazelle",
                   "slug": "002-gazelle"
                 },
                 {
                   "category": "osint",
-                  "id": "aitu-2026-qualification-osint-003",
+                  "id": "aitu-ctf-2026-qualification-osint-003",
                   "name": "Moshpit",
-                  "path": "competitions/aitu/2026/rounds/qualification/osint/003-moshpit",
+                  "path": "competitions/aitu-ctf/2026/rounds/qualification/osint/003-moshpit",
                   "slug": "003-moshpit"
                 },
                 {
                   "category": "pwn",
-                  "id": "aitu-2026-qualification-pwn-001",
+                  "id": "aitu-ctf-2026-qualification-pwn-001",
                   "name": "Bring_The_Snake",
-                  "path": "competitions/aitu/2026/rounds/qualification/pwn/001-bring-the-snake",
+                  "path": "competitions/aitu-ctf/2026/rounds/qualification/pwn/001-bring-the-snake",
                   "slug": "001-bring-the-snake"
                 },
                 {
                   "category": "rev",
-                  "id": "aitu-2026-qualification-rev-001",
+                  "id": "aitu-ctf-2026-qualification-rev-001",
                   "name": "Loader",
-                  "path": "competitions/aitu/2026/rounds/qualification/rev/001-loader",
+                  "path": "competitions/aitu-ctf/2026/rounds/qualification/rev/001-loader",
                   "slug": "001-loader"
                 },
                 {
                   "category": "web",
-                  "id": "aitu-2026-qualification-web-001",
+                  "id": "aitu-ctf-2026-qualification-web-001",
                   "name": "FastandFoodious",
-                  "path": "competitions/aitu/2026/rounds/qualification/web/001-fastandfoodious",
+                  "path": "competitions/aitu-ctf/2026/rounds/qualification/web/001-fastandfoodious",
                   "slug": "001-fastandfoodious"
                 },
                 {
                   "category": "web",
-                  "id": "aitu-2026-qualification-web-002",
+                  "id": "aitu-ctf-2026-qualification-web-002",
                   "name": "Nightbyte",
-                  "path": "competitions/aitu/2026/rounds/qualification/web/002-nightbyte",
+                  "path": "competitions/aitu-ctf/2026/rounds/qualification/web/002-nightbyte",
                   "slug": "002-nightbyte"
                 }
               ],
               "division_id": null,
               "id": "qualification",
               "name": "Qualifiers",
-              "path": "competitions/aitu/2026/rounds/qualification"
+              "path": "competitions/aitu-ctf/2026/rounds/qualification"
             }
           ],
           "year": 2026
         }
       ],
-      "id": "aitu",
+      "id": "aitu-ctf",
       "name": "AITU",
-      "path": "competitions/aitu"
+      "path": "competitions/aitu-ctf"
     }
   ],
   "schema_version": "1.0"
